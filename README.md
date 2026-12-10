@@ -32,4 +32,4 @@ Resource Printer for MI 211 ("the extension") is a Chrome extension that helps p
 
 ## Contact
 
-Questions about this policy: [ADD YOUR CONTACT EMAIL]
+Questions about this policy: venoteco@gmail.com
